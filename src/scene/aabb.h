@@ -33,8 +33,9 @@ struct AABB {
 
       tmin = t0 > tmin ? t0 : tmin;
       tmax = t1 < tmax ? t1 : tmax;
-      if (tmax <= tmin || record->distance < tmin)
+      if (tmax <= tmin || record->distance < tmin) {
         return false;
+      }
     }
     return true;
   }

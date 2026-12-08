@@ -25,7 +25,7 @@
 ## Build
 **MacOS**
 ```sh
-git clone git@github.com:Goomasa/liminar.git
+git clone https://github.com/Goomasa/liminar.git
 
 cmake . -B build -DCMAKE_BUILD_TYPE=Release
 cmake --build build
