@@ -5,6 +5,8 @@
 
 <img src="images/poolroom1.jpg"/>
 
+> This model is available at `models/poolroom1/poolroom1.glb`
+
 ## Features
 
 - Unidirectional pathtracing with MIS

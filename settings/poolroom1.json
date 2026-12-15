@@ -1,0 +1,46 @@
+{
+  "scene":{
+    "background-type":"solid",
+    "background":[0,0,0],
+    "models":{
+      "path":"models/poolroom1",
+      "scale":1.0,
+      "translation":[0,0,0]
+    }
+  },
+
+  "camera":{
+    "model":"pinhole",
+    "pinhole":{
+      "resolution-w":400,
+      "resolution-h":300,
+      "up":[0,1,0],
+      "sensor-center":[50,6,-2],
+      "sensor-width":25,
+      "sensor-dir":[-1,0,0],
+      "sensor-to-hole":20,
+      "w-scale":20
+    },
+
+    "lens":{
+      "resolution-w":400,
+      "resolution-h":400,
+      "up":[0,1,0],
+      "sensor-center":[0,25,120],
+      "sensor-width":30,
+      "sensor-dir":[0,0,-1],
+      "sensor-to-lens":42,
+      "lens-radius":2,
+      "focal-distance":96,
+      "w-scale":1
+    }
+  },
+
+  "renderer":{
+    "supersamples":4,
+    "samples-per-superpixel":4,
+    "threads-num":10,
+    "integrator":"pt",
+    "medium":false
+  }
+}

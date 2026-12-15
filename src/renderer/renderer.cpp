@@ -261,11 +261,11 @@ void Renderer::test_render() const {
       Color accumlated = Color();
       uint32_t idx = pixel_num - resolution_w * v - u - 1;
 
-      for (uint32_t sv = 0; sv < 2; sv++) {
-        for (uint32_t su = 0; su < 2; su++) {
+      for (uint32_t sv = 0; sv < 4; sv++) {
+        for (uint32_t su = 0; su < 4; su++) {
           Random rnd = Random(u * v);
           record.reset();
-          Point3 pixel_pos = camera->get_pixel_pos(u, v, su, sv, 2, &rnd);
+          Point3 pixel_pos = camera->get_pixel_pos(u, v, su, sv, 4, &rnd);
           Ray ray = camera->get_first_ray(&rnd, pixel_pos);
           if (scene->intersect(ray, &record)) {
             accumlated = accumlated + record.normal / 2. + Color(0.5);
@@ -275,7 +275,7 @@ void Renderer::test_render() const {
         }
       }
 
-      image[idx] = accumlated / 4.;
+      image[idx] = accumlated / 16.;
     }
     std::cout << v << std::endl;
   }
